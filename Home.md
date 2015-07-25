@@ -1,4 +1,4 @@
-** Welcome to the Tuscaloosa Web Professionals Resources wiki!**
+**Welcome to the Tuscaloosa Web Professionals Resources wiki!**
 
 * [Building iOS Apps](https://github.com/tuscaloosaweb/resources/wiki/Building-iOS-Apps)
 * [Ruby on Rails](https://github.com/tuscaloosaweb/resources/wiki/Ruby-on-Rails)
